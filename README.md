@@ -1,6 +1,6 @@
 <div>
   
-# RASHID
+# Rashid
 
   
 ### Developer - React, Next.js, Wordpress, Shopify, Wix
