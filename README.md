@@ -7,8 +7,7 @@
 
 *Crafting exceptional digital experiences with modern web technologies*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rashid-pk-4404461b1/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/__rashid__rashi)
+
 
 </div>
 
