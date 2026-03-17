@@ -39,6 +39,11 @@
 </div>
 
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/princekumar-dev74/princekumar-dev74/assets/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://cdn.jsdelivr.net/gh/princekumar-dev74/princekumar-dev74/assets/github-contribution-grid-snake.svg" />
+</picture>
+
 ## 💼 What I Do
 
 - **🎨 Frontend Development**: Building responsive and interactive user interfaces
